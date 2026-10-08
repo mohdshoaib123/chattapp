@@ -1,0 +1,17 @@
+export const tw = {
+  page: 'min-h-screen bg-[#f4f1ea] text-[#23302d] font-sans',
+  auth: 'grid min-h-screen grid-cols-[1.15fr_.85fr] bg-[#f4f1ea] max-[700px]:block',
+  copy: 'relative flex flex-col justify-center overflow-hidden bg-[#1e3933] p-[clamp(40px,9vw,140px)] text-[#f8f4ea] max-[700px]:min-h-[43svh] max-[700px]:p-[34px_28px]',
+  form: 'm-auto grid w-[min(370px,82%)] gap-5 max-[700px]:w-[calc(100%-56px)] max-[700px]:py-[43px]',
+  kicker: 'font-mono text-[10px] font-medium leading-tight tracking-[.14em]',
+  input: 'rounded-[3px] border border-[#dcded5] bg-[#fffdf8] px-[15px] py-[14px] text-sm outline-none focus:border-[#557c6b] focus:ring-4 focus:ring-[#557c6b1a]',
+  button: 'flex items-center justify-between rounded-[3px] border-0 bg-[#de9d38] px-[18px] py-[15px] font-bold text-[#203731] hover:bg-[#efb34e]',
+  shell: 'grid h-screen grid-cols-[350px_1fr] bg-[#fbfaf6] max-[700px]:block',
+  sidebar: 'relative flex flex-col border-r border-[#dcddd4] bg-[#f0eee6] px-[22px] pb-[21px] pt-[30px] max-[700px]:h-screen',
+  row: 'flex items-center',
+  icon: 'grid place-items-center rounded-[3px] border-0 bg-transparent p-2 text-[#60706a] hover:bg-[#e2e4da] hover:text-[#1e3933]',
+  avatar: 'grid h-[38px] w-[38px] flex-none place-items-center rounded-full bg-[#c9d9c9] font-mono text-[11px] font-medium text-[#315347]',
+  conversation: 'flex min-w-0 flex-col bg-[#fbfaf6] max-[700px]:h-screen',
+  messages: 'flex-1 overflow-y-auto p-[35px_clamp(20px,8vw,140px)] max-[700px]:p-[25px_18px]',
+  composer: 'relative mx-[clamp(20px,6vw,90px)] mb-[27px] flex items-center border border-[#e0e0d8] bg-[#f0eee6] p-[7px_9px] max-[700px]:mx-[13px]',
+}
